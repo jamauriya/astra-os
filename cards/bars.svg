@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="190" viewBox="0 0 840 190" role="img" aria-label="Astra OS Memory and Size Chart">
+  <defs>
+    <style>
+      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .grow{transform-origin:bottom center;transform-box:fill-box;animation:grow .8s cubic-bezier(.22,1,.36,1) both}
+      .rise{opacity:0;animation:rise .5s ease forwards}
+      @keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+      @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+      @media(prefers-reduced-motion:reduce){.rise,.swing,.grow,.pop,.pulse,.nudge,.breathe{animation:none!important;opacity:1!important;transform:none!important}}
+    </style>
+  </defs>
+  <rect width="840" height="190" rx="14" fill="#0e0b0e" stroke="#2a1c21" stroke-width="1.5"/>
+  <text x="28" y="34" class="mono" font-size="11.5" font-weight="700" fill="#ff8089" letter-spacing="1.5">SYSTEM FOOTPRINT  //  ASTRA OS 0.1.34</text>
+  <line x1="28" y1="148" x2="812" y2="148" stroke="#2a1c21" stroke-width="1.2"/>
+  
+        <rect class="grow" x="64" y="131" width="84" height="17" rx="5" fill="#e50914" style="animation-delay:0.18s"/>
+        <text x="106" y="123" text-anchor="middle" class="mono rise" font-size="11.5" font-weight="700" fill="#f7f3f0" style="animation-delay:0.18s">1.6 GiB</text>
+        <text x="106" y="168" text-anchor="middle" class="mono" font-size="11" fill="#8b7e83">RAM</text>
+        
+        <rect class="grow" x="214" y="120" width="84" height="28" rx="5" fill="#ff2a3c" style="animation-delay:0.30s"/>
+        <text x="256" y="112" text-anchor="middle" class="mono rise" font-size="11.5" font-weight="700" fill="#f7f3f0" style="animation-delay:0.30s">2.6 GB</text>
+        <text x="256" y="168" text-anchor="middle" class="mono" font-size="11" fill="#8b7e83">ISO</text>
+        
+        <rect class="grow" x="364" y="107" width="84" height="41" rx="5" fill="#ff5c68" style="animation-delay:0.42s"/>
+        <text x="406" y="99" text-anchor="middle" class="mono rise" font-size="11.5" font-weight="700" fill="#f7f3f0" style="animation-delay:0.42s">3.8 GiB</text>
+        <text x="406" y="168" text-anchor="middle" class="mono" font-size="11" fill="#8b7e83">ZRAM</text>
+        
+        <rect class="grow" x="514" y="105" width="84" height="43" rx="5" fill="#9e060e" style="animation-delay:0.54s"/>
+        <text x="556" y="97" text-anchor="middle" class="mono rise" font-size="11.5" font-weight="700" fill="#f7f3f0" style="animation-delay:0.54s">4 GB</text>
+        <text x="556" y="168" text-anchor="middle" class="mono" font-size="11" fill="#8b7e83">MIN RAM</text>
+        
+        <rect class="grow" x="664" y="62" width="84" height="86" rx="5" fill="#f7f3f0" style="animation-delay:0.66s"/>
+        <text x="706" y="54" text-anchor="middle" class="mono rise" font-size="11.5" font-weight="700" fill="#f7f3f0" style="animation-delay:0.66s">8 GB+</text>
+        <text x="706" y="168" text-anchor="middle" class="mono" font-size="11" fill="#8b7e83">REC RAM</text>
+        
+</svg>
