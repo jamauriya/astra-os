@@ -62,7 +62,6 @@ sudo dd if=astraos-0.1.34-amd64.iso of=/dev/sdX bs=4M status=progress oflag=sync
 ## Links & Contact
 
 - **Official Website:** [https://astra-os.cv](https://astra-os.cv)
-- **Website Repository:** [jamauriya/astra-os-website](https://github.com/jamauriya/astra-os-website)
 - **Security & Contact:** [info.veerr@gmail.com](mailto:info.veerr@gmail.com)
 - **Privacy:** Zero telemetry, zero tracking, no online account required.
 - **License:** Original Astra OS scripts and packages are distributed under `GPL-3.0-or-later`.
