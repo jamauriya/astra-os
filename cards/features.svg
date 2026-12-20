@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="232" viewBox="0 0 840 232" role="img" aria-label="Astra OS Core Features">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+      .rise { opacity: 0; animation: rise 0.55s cubic-bezier(.22,1,.36,1) forwards; }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+      
+    @media (prefers-reduced-motion: reduce) {
+      .anim, .rise, .swing, .bar-grow, .dot-pulse, .arrow-nudge, .clover-pulse {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+    
+    </style>
+  </defs>
+  <rect width="840" height="232" rx="14" fill="#060608" stroke="#2a1c21" stroke-width="1.5"/>
+  <text x="24" y="34" class="mono" font-size="12" font-weight="700" fill="#ff8089" letter-spacing="1.6">GRIMOIRE PAGES  //  CORE CAPABILITIES</text>
+  <line x1="24" y1="44" x2="816" y2="44" stroke="#2a1c21" stroke-width="1"/>
+  
+        <g class="rise" style="animation-delay:0.12s">
+          <rect x="24" y="58" width="256" height="70" rx="8" fill="#130e12" stroke="#2a1c21" stroke-width="1"/>
+          <rect x="24" y="58" width="3.5" height="70" rx="2" fill="#e50914"/>
+          <text x="38" y="78" class="mono" font-size="10" font-weight="700" fill="#ff8089" letter-spacing="1.2">PAGE I</text>
+          <text x="38" y="98" class="sans" font-size="14" font-weight="700" fill="#f7f3f0">WindowGlass UI</text>
+          <text x="38" y="115" class="sans" font-size="11" fill="#b4a8ad">Frosted dark &amp; Win11 light glass across shell.</text>
+        </g>
+        
+        <g class="rise" style="animation-delay:0.21s">
+          <rect x="292" y="58" width="256" height="70" rx="8" fill="#130e12" stroke="#2a1c21" stroke-width="1"/>
+          <rect x="292" y="58" width="3.5" height="70" rx="2" fill="#e50914"/>
+          <text x="306" y="78" class="mono" font-size="10" font-weight="700" fill="#ff8089" letter-spacing="1.2">PAGE II</text>
+          <text x="306" y="98" class="sans" font-size="14" font-weight="700" fill="#f7f3f0">Dock &amp; Stipple</text>
+          <text x="306" y="115" class="sans" font-size="11" fill="#b4a8ad">1.30x cosine hover &amp; KWin bloom transitions.</text>
+        </g>
+        
+        <g class="rise" style="animation-delay:0.30s">
+          <rect x="560" y="58" width="256" height="70" rx="8" fill="#130e12" stroke="#2a1c21" stroke-width="1"/>
+          <rect x="560" y="58" width="3.5" height="70" rx="2" fill="#e50914"/>
+          <text x="574" y="78" class="mono" font-size="10" font-weight="700" fill="#ff8089" letter-spacing="1.2">PAGE III</text>
+          <text x="574" y="98" class="sans" font-size="14" font-weight="700" fill="#f7f3f0">Icon Switcher</text>
+          <text x="574" y="115" class="sans" font-size="11" fill="#b4a8ad">Live Fluent vs macOS Glass squircle tiles.</text>
+        </g>
+        
+        <g class="rise" style="animation-delay:0.39s">
+          <rect x="24" y="140" width="256" height="70" rx="8" fill="#130e12" stroke="#2a1c21" stroke-width="1"/>
+          <rect x="24" y="140" width="3.5" height="70" rx="2" fill="#e50914"/>
+          <text x="38" y="160" class="mono" font-size="10" font-weight="700" fill="#ff8089" letter-spacing="1.2">PAGE IV</text>
+          <text x="38" y="180" class="sans" font-size="14" font-weight="700" fill="#f7f3f0">Astra Vault 2.0</text>
+          <text x="38" y="197" class="sans" font-size="11" fill="#b4a8ad">Carrier-bound AES-256 vault &amp; auto-lock.</text>
+        </g>
+        
+        <g class="rise" style="animation-delay:0.48s">
+          <rect x="292" y="140" width="256" height="70" rx="8" fill="#130e12" stroke="#2a1c21" stroke-width="1"/>
+          <rect x="292" y="140" width="3.5" height="70" rx="2" fill="#e50914"/>
+          <text x="306" y="160" class="mono" font-size="10" font-weight="700" fill="#ff8089" letter-spacing="1.2">PAGE V</text>
+          <text x="306" y="180" class="sans" font-size="14" font-weight="700" fill="#f7f3f0">zram + earlyoom</text>
+          <text x="306" y="197" class="sans" font-size="11" fill="#b4a8ad">Focus Boost trims cache for smooth gaming.</text>
+        </g>
+        
+        <g class="rise" style="animation-delay:0.57s">
+          <rect x="560" y="140" width="256" height="70" rx="8" fill="#130e12" stroke="#2a1c21" stroke-width="1"/>
+          <rect x="560" y="140" width="3.5" height="70" rx="2" fill="#e50914"/>
+          <text x="574" y="160" class="mono" font-size="10" font-weight="700" fill="#ff8089" letter-spacing="1.2">PAGE VI</text>
+          <text x="574" y="180" class="sans" font-size="14" font-weight="700" fill="#f7f3f0">Drivers Ready</text>
+          <text x="574" y="197" class="sans" font-size="11" fill="#b4a8ad">Intel, AMD, NVIDIA open, Wi-Fi &amp; SOF audio.</text>
+        </g>
+        
+</svg>
