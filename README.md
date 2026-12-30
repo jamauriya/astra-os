@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.34/astraos-0.1.34-amd64.iso"><img src="./cards/tile-download.svg" width="32.5%" alt="Download Astra OS 0.1.34 ISO" /></a>
+  <a href="https://astra-os.cv#download"><img src="./cards/tile-download.svg" width="32.5%" alt="Download Astra OS 0.1.52 ISO" /></a>
   <a href="https://astra-os.cv"><img src="./cards/tile-website.svg" width="32.5%" alt="Official Website astra-os.cv" /></a>
   <a href="https://astra-os.cv#features"><img src="./cards/tile-vault.svg" width="32.5%" alt="Astra Vault 2.0.0" /></a>
 </p>
@@ -26,10 +26,13 @@
 
 Astra OS is a Debian Trixie + KDE Plasma 6 desktop operating system built for people who want the clean feel of Windows 11 and macOS without telemetry, ads, forced accounts, or sluggish bloat. It runs fast on older laptops and desktops as well as inside VirtualBox/QEMU, boots straight to a usable desktop, and includes everyday drivers and privacy tools out of the box.
 
-- **Latest release:** `0.1.34` (`amd64`, ~2.6 GB ISO)
+- **Latest release:** `0.1.52` (`amd64`, ~2.9 GB ISO — `3,084,478,464 bytes`)
 - **Website:** [astra-os.cv](https://astra-os.cv)
-- **Direct ISO:** [astraos-0.1.34-amd64.iso](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.34/astraos-0.1.34-amd64.iso)
-- **SHA-256:** [astraos-0.1.34-amd64.iso.sha256](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.34/astraos-0.1.34-amd64.iso.sha256)
+- **1-Command Download & Verify:** `curl -fsSL https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.52/download-astraos-0.1.52.sh | bash`
+- **Direct Parts (all 6 required):** [Part 00](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.52/astraos-0.1.52-amd64.iso.part00) · [Part 01](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.52/astraos-0.1.52-amd64.iso.part01) · [Part 02](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.52/astraos-0.1.52-amd64.iso.part02) · [Part 03](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.52/astraos-0.1.52-amd64.iso.part03) · [Part 04](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.52/astraos-0.1.52-amd64.iso.part04) · [Part 05](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.52/astraos-0.1.52-amd64.iso.part05)
+- **SHA-256:** [astraos-0.1.52-amd64.iso.sha256](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.52/astraos-0.1.52-amd64.iso.sha256)
+- **Parts SHA-256:** [astraos-0.1.52-amd64.iso.parts.sha256](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.52/astraos-0.1.52-amd64.iso.parts.sha256)
+- **Archived ISO (0.1.34):** [astraos-0.1.34-amd64.iso](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.34/astraos-0.1.34-amd64.iso)
 - **License:** `GPL-3.0-or-later` (with package-level notices in `/usr/share/doc/astra-os/`)
 - **Contact / Security:** `info.veerr@gmail.com`
 
@@ -91,14 +94,19 @@ Astra OS is a Debian Trixie + KDE Plasma 6 desktop operating system built for pe
 Always verify the ISO checksum before flashing to a USB drive:
 
 ```bash
-sha256sum astraos-0.1.34-amd64.iso
-# Expected: fb52a728e387b908bff798acabc1a97b8fdfd6da25f49c15ac8470ca47f0faab
+# Option 1: Auto-download, join & verify in one command
+curl -fsSL https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.52/download-astraos-0.1.52.sh | bash
+
+# Option 2: Join manually after downloading all 6 parts
+cat astraos-0.1.52-amd64.iso.part0[0-5] > astraos-0.1.52-amd64.iso
+sha256sum astraos-0.1.52-amd64.iso
+# Expected: a7cc73c0c52b4c0161544517b8db7e30989395b06ba84010e215bd5552fe16ef
 ```
 
 Flash to USB on Linux (replace `/dev/sdX` with your USB device):
 
 ```bash
-sudo dd if=astraos-0.1.34-amd64.iso of=/dev/sdX bs=4M status=progress oflag=sync
+sudo dd if=astraos-0.1.52-amd64.iso of=/dev/sdX bs=4M status=progress oflag=sync
 ```
 
 On Windows, use **Rufus** or **balenaEtcher** and select the downloaded ISO.
