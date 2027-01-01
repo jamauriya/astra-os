@@ -20,8 +20,8 @@
     <rect width="270" height="150" rx="12" fill="#b80710" stroke="#ff2a3c" stroke-width="1.5"/>
     <rect x="-180" y="0" width="110" height="150" fill="url(#sw)" transform="skewX(-20)"><animate attributeName="x" from="-180" to="340" dur="4.2s" begin="1.1s" repeatCount="indefinite"/></rect>
     <text x="22" y="34" class="mono" font-size="11" font-weight="700" fill="#ffe4e6" letter-spacing="1.4">DOWNLOAD ISO</text>
-    <text x="22" y="90" class="sans" font-size="36" font-weight="900" fill="#f7f3f0">2.9 GB</text>
-    <text x="22" y="124" class="sans" font-size="13" font-weight="500" fill="#e5dadc">Astra OS 0.1.52 (amd64)</text>
+    <text x="22" y="90" class="sans" font-size="36" font-weight="900" fill="#f7f3f0">3.0 GB</text>
+    <text x="22" y="124" class="sans" font-size="13" font-weight="500" fill="#e5dadc">Astra OS 0.1.55 (amd64)</text>
     <text x="228" y="36" class="sans nudge" font-size="18" font-weight="700" fill="#ffe4e6">→</text>
   </g>
 </svg>
