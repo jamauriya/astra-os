@@ -38,7 +38,7 @@
     <g class="rise d1">
       <rect width="318" height="26" rx="4" fill="#180b10" stroke="#661c25" stroke-width="1"/>
       <circle class="pulse" cx="15" cy="13" r="4" fill="#e50914"/>
-      <text x="28" y="17" class="mono" font-size="11" font-weight="700" fill="#ff8089" letter-spacing="1.1">ASTRA OS v0.1.52  •  DEBIAN TRIXIE  •  AMD64</text>
+      <text x="28" y="17" class="mono" font-size="11" font-weight="700" fill="#ff8089" letter-spacing="1.1">ASTRA OS v0.1.55  •  DEBIAN TRIXIE  •  AMD64</text>
     </g>
     <text x="0" y="98" class="sans rise d2" font-size="60" font-weight="900" letter-spacing="2.5" fill="url(#ts)">ASTRA OS</text>
     <text x="0" y="132" class="sans rise d3" font-size="16" font-weight="500" fill="#c8bfc2">Five-Leaf Crimson Linux Desktop. Lean, glass-clean, hardware ready.</text>
