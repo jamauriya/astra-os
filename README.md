@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://astra-os.cv#download"><img src="https://img.shields.io/badge/release-0.1.55-e11d48?style=flat-square&labelColor=140d11" alt="Astra OS 0.1.55" /></a>
+  <a href="https://astra-os.cv#download"><img src="https://img.shields.io/badge/release-0.1.56-e11d48?style=flat-square&labelColor=140d11" alt="Astra OS 0.1.56" /></a>
   <img src="https://img.shields.io/badge/base-Debian%20Trixie-f43f5e?style=flat-square&labelColor=140d11&logo=debian&logoColor=fff" alt="Debian Trixie" />
   <img src="https://img.shields.io/badge/desktop-KDE%20Plasma%206-fb7185?style=flat-square&labelColor=140d11&logo=kde&logoColor=fff" alt="KDE Plasma 6" />
   <img src="https://img.shields.io/badge/license-GPL--3.0--or--later-34d399?style=flat-square&labelColor=140d11" alt="GPL-3.0-or-later" />
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="https://astra-os.cv#download"><img src="./cards/tile-download.svg" width="32.5%" alt="Download Astra OS 0.1.55 ISO" /></a>
+  <a href="https://sourceforge.net/projects/astra-os/files/0.1.56/astraos-0.1.56-amd64.iso/download"><img src="./cards/tile-download.svg" width="32.5%" alt="Download Astra OS 0.1.56 ISO" /></a>
   <a href="https://astra-os.cv"><img src="./cards/tile-website.svg" width="32.5%" alt="Official Website astra-os.cv" /></a>
   <a href="https://astra-os.cv#features"><img src="./cards/tile-vault.svg" width="32.5%" alt="Astra Vault 2.0.0" /></a>
 </p>
@@ -37,7 +37,7 @@
   <tr>
     <td width="55%" align="center">
       <a href="https://astra-os.cv"><img src="./assets/website-hero.png" alt="Astra OS official website hero showcase" /></a>
-      <br/><sub><b>astra-os.cv</b> — Build 0.1.55, 8 themes, Wine 64-bit &amp; SHA-256 verification</sub>
+      <br/><sub><b>astra-os.cv</b> — Build 0.1.56, 8 themes, Wine 64-bit &amp; SHA-256 verification</sub>
     </td>
     <td width="45%" align="center">
       <a href="https://github.com/jamauriya/astra-beam"><img src="./assets/website-companion.png" alt="Astra Beam companion tool section on astra-os.cv" /></a>
@@ -54,14 +54,12 @@
 
 Astra OS is a Debian Trixie + KDE Plasma 6 desktop operating system built for people who want the clean feel of Windows 11 and macOS without telemetry, ads, forced accounts, or sluggish bloat. It runs fast on older laptops and desktops as well as inside VirtualBox/QEMU, boots straight to a usable desktop, and includes everyday drivers and privacy tools out of the box.
 
-- **Latest release:** `0.1.55` (`amd64`, ~3.0 GB ISO — `3,164,401,664 bytes`)
+- **Latest release:** `0.1.56` (`amd64`, ~3.0 GB single direct ISO — `3,211,192,320 bytes`)
+- **Direct Download (SourceForge — no splitting needed!):** [**Download `astraos-0.1.56-amd64.iso`**](https://sourceforge.net/projects/astra-os/files/0.1.56/astraos-0.1.56-amd64.iso/download)
+- **SHA-256:** `c51606aeacd0d1185465fbfdc0f36a53de0cf282bf89b3c29169e8960af8f127`
 - **Website:** [astra-os.cv](https://astra-os.cv)
 - **Live APT Updates:** [apt.astra-os.cv](https://apt.astra-os.cv) (`Settings → Updates` or `sudo apt update && sudo apt upgrade`)
-- **1-Command Download & Verify:** `curl -fsSL https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.55/download-astraos-0.1.55.sh | bash`
-- **Direct Parts (all 7 required):** [Part 00](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.55/astraos-0.1.55-amd64.iso.part00) · [Part 01](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.55/astraos-0.1.55-amd64.iso.part01) · [Part 02](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.55/astraos-0.1.55-amd64.iso.part02) · [Part 03](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.55/astraos-0.1.55-amd64.iso.part03) · [Part 04](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.55/astraos-0.1.55-amd64.iso.part04) · [Part 05](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.55/astraos-0.1.55-amd64.iso.part05) · [Part 06](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.55/astraos-0.1.55-amd64.iso.part06)
-- **SHA-256:** [astraos-0.1.55-amd64.iso.sha256](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.55/astraos-0.1.55-amd64.iso.sha256)
-- **Parts SHA-256:** [astraos-0.1.55-amd64.iso.parts.sha256](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.55/astraos-0.1.55-amd64.iso.parts.sha256)
-- **Previous Build (0.1.52):** [download-astraos-0.1.52.sh](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.52/download-astraos-0.1.52.sh)
+- **Previous Builds:** [0.1.55 (GitHub Release)](https://github.com/jamauriya/astra-os/releases/tag/v0.1.55) · [0.1.52](https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.52/download-astraos-0.1.52.sh)
 - **License:** `GPL-3.0-or-later` (with package-level notices in `/usr/share/doc/astra-os/`)
 - **Contact / Security:** `info.veerr@gmail.com`
 
@@ -118,51 +116,52 @@ Astra OS is a Debian Trixie + KDE Plasma 6 desktop operating system built for pe
 
 ---
 
-## Download, Merge, Verify & Flash
+## Download, Verify & Flash
 
-> **Why is the ISO split into multiple parts?**  
-> GitHub Releases enforces a **2 GB per-file limit**, and Astra OS is **3.0 GB**. Splitting into smaller parts also lets browsers resume safely if your connection drops. Put **all downloaded parts into the same folder**, then merge them into one `.iso` below.
+> **Single Direct ISO Download (No Splitting Required!)**  
+> Astra OS `0.1.56` (`3.0 GB`) is now hosted as **one complete `.iso` file** on SourceForge — no parts to merge!
 
-### Option 1 — Automatic (Linux / macOS / WSL, Recommended)
-Downloads, merges, verifies SHA-256, and cleans up temporary parts automatically:
+<p align="left">
+  <a href="https://sourceforge.net/projects/astra-os/files/0.1.56/astraos-0.1.56-amd64.iso/download"><img src="https://img.shields.io/badge/Download%20ISO-0.1.56%20(3.0%20GB)-e11d48?style=for-the-badge&logo=sourceforge&logoColor=fff" alt="Download Astra OS 0.1.56 ISO from SourceForge" /></a>
+</p>
+
+### 1. Direct Download
+- **Browser (1-click):** [astraos-0.1.56-amd64.iso](https://sourceforge.net/projects/astra-os/files/0.1.56/astraos-0.1.56-amd64.iso/download)
+- **Terminal (`curl`):**
 ```bash
-curl -fsSL https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.55/download-astraos-0.1.55.sh | bash
+curl -L -o astraos-0.1.56-amd64.iso "https://sourceforge.net/projects/astra-os/files/0.1.56/astraos-0.1.56-amd64.iso/download"
 ```
 
-### Option 2 — Manual Merge on Linux / macOS
-After downloading all 7 parts (`part00`–`part06`) into `~/Downloads`:
+### 2. Verify SHA-256 Checksum
+Expected SHA-256:
+```text
+c51606aeacd0d1185465fbfdc0f36a53de0cf282bf89b3c29169e8960af8f127
+```
+- **Linux:**
 ```bash
-cd ~/Downloads
-cat astraos-0.1.55-amd64.iso.part0[0-6] > astraos-0.1.55-amd64.iso
-sha256sum astraos-0.1.55-amd64.iso   # macOS: shasum -a 256 astraos-0.1.55-amd64.iso
-# Expected: bbbd6f1be17e0422b135701ca7bf82e20a375bcbe097e841da6b78c0633aa787
+sha256sum astraos-0.1.56-amd64.iso
 ```
-
-### Option 3 — Manual Merge on Windows (Command Prompt)
-After downloading all 7 parts into `Downloads`:
-```cmd
-cd /d %USERPROFILE%\Downloads
-copy /b astraos-0.1.55-amd64.iso.part00+astraos-0.1.55-amd64.iso.part01+astraos-0.1.55-amd64.iso.part02+astraos-0.1.55-amd64.iso.part03+astraos-0.1.55-amd64.iso.part04+astraos-0.1.55-amd64.iso.part05+astraos-0.1.55-amd64.iso.part06 astraos-0.1.55-amd64.iso
-certutil -hashfile astraos-0.1.55-amd64.iso SHA256
+- **macOS:**
+```bash
+shasum -a 256 astraos-0.1.56-amd64.iso
 ```
-
-### Option 4 — Manual Merge on Windows (PowerShell)
+- **Windows (PowerShell):**
 ```powershell
-cd $HOME\Downloads
-$out = [IO.File]::Create("$PWD\astraos-0.1.55-amd64.iso")
-0..6 | ForEach-Object { $in = [IO.File]::OpenRead("$PWD\astraos-0.1.55-amd64.iso.part{0:D2}" -f $_); $in.CopyTo($out); $in.Close() }
-$out.Close()
-(Get-FileHash -Algorithm SHA256 astraos-0.1.55-amd64.iso).Hash.ToLower()
+(Get-FileHash -Algorithm SHA256 astraos-0.1.56-amd64.iso).Hash.ToLower()
+```
+- **Windows (CMD):**
+```cmd
+certutil -hashfile astraos-0.1.56-amd64.iso SHA256
 ```
 
-> **7-Zip Tip (`.7z.001` / `.7z.002` releases):** No command is needed — put all archive parts in the same folder, right-click the `.7z.001` file, and choose **7-Zip → Extract Here**.
-
-### Flash to USB (8 GB+ Drive)
-- **Windows / macOS:** Use **[Rufus](https://rufus.ie)** or **balenaEtcher** and select the merged `astraos-0.1.55-amd64.iso`.
-- **Linux:** Replace `/dev/sdX` with your USB drive (verify with `lsblk` first):
+### 3. Flash to USB (8 GB+ Drive)
+- **Windows / macOS:** Use **[Rufus](https://rufus.ie)** or **balenaEtcher** and select `astraos-0.1.56-amd64.iso`.
+- **Linux:** Replace `/dev/sdX` with your USB drive (check with `lsblk` first):
 ```bash
-sudo dd if=astraos-0.1.55-amd64.iso of=/dev/sdX bs=4M status=progress oflag=sync
+sudo dd if=astraos-0.1.56-amd64.iso of=/dev/sdX bs=4M status=progress oflag=sync
 ```
+
+> **Looking for older split releases (`0.1.55`)?** See [Release v0.1.55](https://github.com/jamauriya/astra-os/releases/tag/v0.1.55) for the archived 7-part download and merge instructions.
 
 ### VirtualBox Testing Settings
 - **Type / Version:** Linux → Debian (64-bit)
