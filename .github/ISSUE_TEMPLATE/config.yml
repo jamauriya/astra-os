@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security Vulnerability Report
+    url: https://github.com/jamauriya/astra-os/blob/main/SECURITY.md
+    about: Please report security bugs privately instead of opening a public issue.
