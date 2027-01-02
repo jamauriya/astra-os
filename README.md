@@ -3,6 +3,15 @@
 </p>
 
 <p align="center">
+  <a href="https://astra-os.cv#download"><img src="https://img.shields.io/badge/release-0.1.55-e11d48?style=flat-square&labelColor=140d11" alt="Astra OS 0.1.55" /></a>
+  <img src="https://img.shields.io/badge/base-Debian%20Trixie-f43f5e?style=flat-square&labelColor=140d11&logo=debian&logoColor=fff" alt="Debian Trixie" />
+  <img src="https://img.shields.io/badge/desktop-KDE%20Plasma%206-fb7185?style=flat-square&labelColor=140d11&logo=kde&logoColor=fff" alt="KDE Plasma 6" />
+  <img src="https://img.shields.io/badge/license-GPL--3.0--or--later-34d399?style=flat-square&labelColor=140d11" alt="GPL-3.0-or-later" />
+  <a href="https://apt.astra-os.cv"><img src="https://img.shields.io/badge/APT-apt.astra--os.cv-34d399?style=flat-square&labelColor=140d11" alt="Signed APT Updates" /></a>
+  <a href="https://instagram.com/jamauriyaa"><img src="https://img.shields.io/badge/instagram-%40jamauriyaa-f43f5e?style=flat-square&labelColor=140d11&logo=instagram&logoColor=fff" alt="Instagram @jamauriyaa" /></a>
+</p>
+
+<p align="center">
   <img src="./cards/grid.svg" width="100%" alt="Astra OS Crimson Build Activity Graph" />
 </p>
 
@@ -129,9 +138,36 @@ On Windows, use **Rufus** or **balenaEtcher** and select the downloaded ISO.
 
 ---
 
+## What's New in `0.1.55` (Build 55)
+
+- **Astra Pilot Live Voice Mode:** Animated Voice Orb, VAD speech detection, Kokoro Sky + 8 voices, barge-in support, offline TinyASR STT, and on-demand `ydotool` socket.
+- **Wallpaper-Matched Start Menu & Floating Dock:** Live aurora wash, Categories default view, 2-column layout, 4 floating footer capsules, and crisp 46 px icons.
+- **Pure OLED Black (`#000000`) Theme:** Balanced card elevation across Style, Card, Dynamic Island (`Canvas.Image` low RAM/GPU), EdgeWidgets, and redesigned Startup Manager.
+- **Performance & Slimmer ISO:** Astra Store is now strictly on-demand (**0 MB idle**), Astra SOC uses a virtualized table + parallel scan, and the ISO dropped from **3.1 GB → 3.0 GB** (227 hollow border paths removed across 140 SVG icons).
+- **Bug Fixes & Hardening:** Fixed Wi-Fi list overlap in `Settings → Network`, removed square blur halo outside rounded Start Menu/popup curves, fixed login splash and readonly binding, and hardened 14+ packages.
+
+---
+
+## Companion Tools
+
+| Tool | What it does | Link |
+| :--- | :--- | :--- |
+| **Astra Beam** | Ultra-light wireless LAN file sharing &amp; rich image clipboard sync (QR pairing, `send` CLI, **0 MB RAM when closed**) | [jamauriya/astra-beam](https://github.com/jamauriya/astra-beam) |
+| **Astra APT** | Signed live APT update repository &amp; build release notes (`Settings → Updates`) | [apt.astra-os.cv](https://apt.astra-os.cv) · [jamauriya/astra-apt](https://github.com/jamauriya/astra-apt) |
+
+<p align="center">
+  <a href="https://github.com/jamauriya/astra-beam">
+    <img src="https://raw.githubusercontent.com/jamauriya/astra-beam/main/assets/screenshot-desktop-clip.png" width="76%" alt="Astra Beam — companion LAN file and clipboard sharing tool" />
+  </a>
+  <br/><sub><b>Astra Beam v1.1.3</b> — pair any phone over Wi-Fi with zero cloud or background daemon</sub>
+</p>
+
+---
+
 ## Maintainer
 
 Built and maintained by **Ranveer Singh** ([@jamauriya](https://github.com/jamauriya)) — Ethical Hacker, Cybersecurity Researcher, and Educator.
 
 - Website: [astra-os.cv](https://astra-os.cv)
+- Instagram: [@jamauriyaa](https://instagram.com/jamauriyaa)
 - Email: `info.veerr@gmail.com`
