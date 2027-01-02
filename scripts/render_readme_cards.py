@@ -62,16 +62,16 @@ def render_hero() -> str:
   <line x1="0" y1="2" x2="840" y2="2" stroke="#e50914" stroke-width="3"/>
   <g transform="translate(48,54)">
     <g class="rise d1">
-      <rect width="318" height="26" rx="4" fill="#180b10" stroke="#661c25" stroke-width="1"/>
+      <rect width="370" height="26" rx="4" fill="#180b10" stroke="#661c25" stroke-width="1"/>
       <circle class="pulse" cx="15" cy="13" r="4" fill="#e50914"/>
-      <text x="28" y="17" class="mono" font-size="11" font-weight="700" fill="#ff8089" letter-spacing="1.1">ASTRA OS v0.1.34  •  DEBIAN TRIXIE  •  AMD64</text>
+      <text x="28" y="17" class="mono" font-size="11" font-weight="700" fill="#ff8089" letter-spacing="1.1">ASTRA OS v0.1.55  •  DEBIAN TRIXIE  •  AMD64</text>
     </g>
     <text x="0" y="98" class="sans rise d2" font-size="60" font-weight="900" letter-spacing="2.5" fill="url(#ts)">ASTRA OS</text>
     <text x="0" y="132" class="sans rise d3" font-size="16" font-weight="500" fill="#c8bfc2">Five-Leaf Crimson Linux Desktop. Lean, glass-clean, hardware ready.</text>
     <text x="0" y="164" class="mono rise d3" font-size="12" fill="#8b7e83">astra-os.cv  ◆  info.veerr@gmail.com  ◆  GPL-3.0-or-later</text>
   </g>
-  <g transform="translate(612,34) scale(1.92)" class="breathe">
-    <g fill="url(#cr)" stroke="#f7f3f0" stroke-width="1.4" stroke-linejoin="round">{CLOVER_PATHS}</g>
+  <g transform="translate(612,34) scale(1.92)">
+    <g class="breathe" fill="url(#cr)" stroke="#f7f3f0" stroke-width="1.4" stroke-linejoin="round">{CLOVER_PATHS}</g>
   </g>
 </svg>"""
 
