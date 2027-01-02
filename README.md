@@ -149,8 +149,8 @@ certutil -hashfile astraos-0.1.55-amd64.iso SHA256
 ### Option 4 — Manual Merge on Windows (PowerShell)
 ```powershell
 cd $HOME\Downloads
-$out = [IO.File]::Create("$PWDstraos-0.1.55-amd64.iso")
-0..6 | ForEach-Object { $in = [IO.File]::OpenRead("$PWDstraos-0.1.55-amd64.iso.part{0:D2}" -f $_); $in.CopyTo($out); $in.Close() }
+$out = [IO.File]::Create("$PWD\astraos-0.1.55-amd64.iso")
+0..6 | ForEach-Object { $in = [IO.File]::OpenRead("$PWD\astraos-0.1.55-amd64.iso.part{0:D2}" -f $_); $in.CopyTo($out); $in.Close() }
 $out.Close()
 (Get-FileHash -Algorithm SHA256 astraos-0.1.55-amd64.iso).Hash.ToLower()
 ```
