@@ -118,27 +118,51 @@ Astra OS is a Debian Trixie + KDE Plasma 6 desktop operating system built for pe
 
 ---
 
-## Verify & Flash
+## Download, Merge, Verify & Flash
 
-Always verify the ISO checksum before flashing to a USB drive:
+> **Why is the ISO split into multiple parts?**  
+> GitHub Releases enforces a **2 GB per-file limit**, and Astra OS is **3.0 GB**. Splitting into smaller parts also lets browsers resume safely if your connection drops. Put **all downloaded parts into the same folder**, then merge them into one `.iso` below.
 
+### Option 1 — Automatic (Linux / macOS / WSL, Recommended)
+Downloads, merges, verifies SHA-256, and cleans up temporary parts automatically:
 ```bash
-# Option 1: Auto-download, join & verify in one command
 curl -fsSL https://gitlab.com/api/v4/projects/90544016/packages/generic/astra-os/0.1.55/download-astraos-0.1.55.sh | bash
+```
 
-# Option 2: Join manually after downloading all 7 parts
+### Option 2 — Manual Merge on Linux / macOS
+After downloading all 7 parts (`part00`–`part06`) into `~/Downloads`:
+```bash
+cd ~/Downloads
 cat astraos-0.1.55-amd64.iso.part0[0-6] > astraos-0.1.55-amd64.iso
-sha256sum astraos-0.1.55-amd64.iso
+sha256sum astraos-0.1.55-amd64.iso   # macOS: shasum -a 256 astraos-0.1.55-amd64.iso
 # Expected: bbbd6f1be17e0422b135701ca7bf82e20a375bcbe097e841da6b78c0633aa787
 ```
 
-Flash to USB on Linux (replace `/dev/sdX` with your USB device):
+### Option 3 — Manual Merge on Windows (Command Prompt)
+After downloading all 7 parts into `Downloads`:
+```cmd
+cd /d %USERPROFILE%\Downloads
+copy /b astraos-0.1.55-amd64.iso.part00+astraos-0.1.55-amd64.iso.part01+astraos-0.1.55-amd64.iso.part02+astraos-0.1.55-amd64.iso.part03+astraos-0.1.55-amd64.iso.part04+astraos-0.1.55-amd64.iso.part05+astraos-0.1.55-amd64.iso.part06 astraos-0.1.55-amd64.iso
+certutil -hashfile astraos-0.1.55-amd64.iso SHA256
+```
 
+### Option 4 — Manual Merge on Windows (PowerShell)
+```powershell
+cd $HOME\Downloads
+$out = [IO.File]::Create("$PWDstraos-0.1.55-amd64.iso")
+0..6 | ForEach-Object { $in = [IO.File]::OpenRead("$PWDstraos-0.1.55-amd64.iso.part{0:D2}" -f $_); $in.CopyTo($out); $in.Close() }
+$out.Close()
+(Get-FileHash -Algorithm SHA256 astraos-0.1.55-amd64.iso).Hash.ToLower()
+```
+
+> **7-Zip Tip (`.7z.001` / `.7z.002` releases):** No command is needed — put all archive parts in the same folder, right-click the `.7z.001` file, and choose **7-Zip → Extract Here**.
+
+### Flash to USB (8 GB+ Drive)
+- **Windows / macOS:** Use **[Rufus](https://rufus.ie)** or **balenaEtcher** and select the merged `astraos-0.1.55-amd64.iso`.
+- **Linux:** Replace `/dev/sdX` with your USB drive (verify with `lsblk` first):
 ```bash
 sudo dd if=astraos-0.1.55-amd64.iso of=/dev/sdX bs=4M status=progress oflag=sync
 ```
-
-On Windows, use **Rufus** or **balenaEtcher** and select the downloaded ISO.
 
 ### VirtualBox Testing Settings
 - **Type / Version:** Linux → Debian (64-bit)
