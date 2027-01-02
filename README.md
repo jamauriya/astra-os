@@ -31,6 +31,25 @@
 
 ---
 
+## Official Website Preview (astra-os.cv)
+
+<table>
+  <tr>
+    <td width="55%" align="center">
+      <a href="https://astra-os.cv"><img src="./assets/website-hero.png" alt="Astra OS official website hero showcase" /></a>
+      <br/><sub><b>astra-os.cv</b> — Build 0.1.55, 8 themes, Wine 64-bit &amp; SHA-256 verification</sub>
+    </td>
+    <td width="45%" align="center">
+      <a href="https://github.com/jamauriya/astra-beam"><img src="./assets/website-companion.png" alt="Astra Beam companion tool section on astra-os.cv" /></a>
+      <br/><sub><b>Companion Tool</b> — Astra Beam LAN &amp; clipboard sync</sub>
+    </td>
+  </tr>
+</table>
+
+> *Live desktop screenshots from VirtualBox/QEMU will be added here once captured inside a clean Astra OS session.*
+
+---
+
 ## About Astra OS
 
 Astra OS is a Debian Trixie + KDE Plasma 6 desktop operating system built for people who want the clean feel of Windows 11 and macOS without telemetry, ads, forced accounts, or sluggish bloat. It runs fast on older laptops and desktops as well as inside VirtualBox/QEMU, boots straight to a usable desktop, and includes everyday drivers and privacy tools out of the box.
